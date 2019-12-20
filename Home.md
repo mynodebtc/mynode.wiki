@@ -1,7 +1,5 @@
 # Welcome to the myNode wiki!
 
-## Getting started
-
 ## Supported Devices
 We currently support images for the following devices:
  - Raspberry Pi 3
@@ -9,9 +7,11 @@ We currently support images for the following devices:
  - Rock64
  - RockPro64
 
+## Getting started
+
 ### Community (free) edition
 
-1. Download an Image
+1. Download an image
     * [Downloads](https://mynodebtc.com/download)
 2. Flash Image onto SD Card
     * Download [Etcher](https://www.balena.io/etcher/)
@@ -28,18 +28,23 @@ We currently support images for the following devices:
 
 ## Installed components
 
-### Bitcoin
-### Lightning (LND)
-### Electrum server (electrs)
-### BTC RPC explorer
-### RTL
-### Bitcoin CLI
-### LND Connect
-### LND Hub
-### JoinMarket
-### VPN for remote access [Premium]
-### Tor for remote access [Premium]
-### Docker
-### Netdata Monitor
-### Glances
-### Web Linux Terminal (WebSSH2)
+* Bitcoin
+* Lightning (LND)
+* Electrum server (electrs)
+* BTC RPC explorer
+* RTL
+* Bitcoin CLI
+* LND Connect
+* LND Hub
+* JoinMarket
+* VPN for remote access [Premium]
+* Tor for remote access [Premium]
+* Docker
+* Netdata Monitor
+* Glances
+* Web Linux Terminal (WebSSH2)
+
+## Join the community
+
+* [Telegram](https://t.me/mynode_btc)
+* [Reddit](https://www.reddit.com/r/mynodebtc/)
