@@ -1,0 +1,45 @@
+# Welcome to the myNode wiki!
+
+## Getting started
+
+## Supported Devices
+We currently support images for the following devices:
+ - Raspberry Pi 3
+ - Raspberry Pi 4
+ - Rock64
+ - RockPro64
+
+### Community (free) edition
+
+1. Download an Image
+    * [Downloads](https://mynodebtc.com/download)
+2. Flash Image onto SD Card
+    * Download [Etcher](https://www.balena.io/etcher/)
+    * Flash Downloaded Image
+3. Insert SD Card and Boot your Device
+4. Attach External HD to Device
+    * 1TB+ Required
+5. Visit http://mynode.local/ or http://ip_of_device/
+6. Read this [guide](https://mynodebtc.com/guide/getting_started)
+
+### Premium edition
+
+[Order a myNode](https://mynodebtc.com/order_now)
+
+## Installed components
+
+### Bitcoin
+### Lightning (LND)
+### Electrum server (electrs)
+### BTC RPC explorer
+### RTL
+### Bitcoin CLI
+### LND Connect
+### LND Hub
+### JoinMarket
+### VPN for remote access [Premium]
+### Tor for remote access [Premium]
+### Docker
+### Netdata Monitor
+### Glances
+### Web Linux Terminal (WebSSH2)
