@@ -1,5 +1,3 @@
-# Welcome to the myNode wiki!
-
 ## Supported Devices
 We currently support images for the following devices:
  - Raspberry Pi 3
@@ -28,7 +26,7 @@ We currently support images for the following devices:
 
 ## Installed components
 
-* Bitcoin
+* [Bitcoin](https://github.com/mynodebtc/mynode/wiki/Bitcoin)
 * Lightning (LND)
 * Electrum server (electrs)
 * BTC RPC explorer
