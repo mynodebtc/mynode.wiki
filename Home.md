@@ -36,7 +36,7 @@ We currently support images for the following devices:
 * LND Hub
 * JoinMarket
 * VPN for remote access [Premium]
-* Tor for remote access [Premium]
+* [Tor for remote access](https://github.com/mynodebtc/mynode/wiki/Tor-for-remote-access) [Premium]
 * Docker
 * Netdata Monitor
 * Glances
