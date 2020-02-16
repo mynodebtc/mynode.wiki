@@ -32,6 +32,9 @@ We currently support images for the following devices:
 * BTC RPC explorer
 * RTL
 * Bitcoin CLI
+* BTCPay server
+* Samourai Whirlpool
+* Mempool Space
 * LND Connect
 * LND Hub
 * JoinMarket
