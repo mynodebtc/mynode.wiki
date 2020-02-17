@@ -45,6 +45,12 @@ We currently support images for the following devices:
 * Glances
 * Web Linux Terminal (WebSSH2)
 
+## Updating myNode
+
+_Community edition_ users can follow the detailed instructions on [Updating myNode using CLI](https://github.com/mynodebtc/mynode/wiki/Updating-myNode-using-CLI).
+
+_Premium edition_ users can use the **upgrade** button on the [settings page](mynode.local/settings).
+
 ## Join the community
 
 * [Telegram](https://t.me/mynode_btc)
