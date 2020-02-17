@@ -4,6 +4,7 @@ We currently support images for the following devices:
  - Raspberry Pi 4
  - Rock64
  - RockPro64
+ - Virtual Machine (VirtualBox hosting Windows/OS X/Linux/Solaris, VMWare hosting Windows/OS X/Linux)
 
 ## Getting started
 
