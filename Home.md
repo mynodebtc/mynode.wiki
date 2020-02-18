@@ -20,6 +20,7 @@ We currently support images for the following devices:
     * 1TB+ Required
 5. Visit http://mynode.local/ or http://ip_of_device/
 6. Read this [guide](https://mynodebtc.com/guide/getting_started)
+7. [Alternate ways to setup](https://github.com/mynodebtc/mynode/wiki/Alternate-ways-to-setup-myNode)
 
 ### Premium edition
 
