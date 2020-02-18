@@ -57,4 +57,4 @@
     * `cd ~`
 
 17. `sudo ./setup_device.sh localhost`
-18. Let the magic happen!
+18. Let the magic happen! Repeat the last step if something goes wrong.
