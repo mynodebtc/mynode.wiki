@@ -30,7 +30,7 @@ We currently support images for the following devices:
 
 * [Bitcoin](https://github.com/mynodebtc/mynode/wiki/Bitcoin)
 * Lightning (LND)
-* Electrum server (electrs)
+* Electrum Rust server ([electrs](https://github.com/romanz/electrs/))
 * BTC RPC explorer
 * RTL
 * Bitcoin CLI
