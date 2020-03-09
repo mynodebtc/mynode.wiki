@@ -1,5 +1,3 @@
-# Setup Base Image (Debian)
-
 1. Setup Base OS
 
    Install Debian 10.1.0 Net-install via CD
