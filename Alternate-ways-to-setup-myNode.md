@@ -63,7 +63,8 @@
 ***
 
 
-# Setting up myNode on a standard PC/Laptop/Desktop (amd64) as a Dedicated Machine (as discussed here: https://github.com/mynodebtc/mynode/issues/355 this is being added by @maltokyo )
+# Setting up myNode on a standard PC/Laptop/Desktop (amd64) as a Dedicated Machine
+(as discussed here: https://github.com/mynodebtc/mynode/issues/355 this is being added by @maltokyo )
 
 1. Setup Base OS - Install Debian 10.4 Net-install via CD/USB stick etc:
 
