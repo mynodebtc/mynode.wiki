@@ -120,7 +120,7 @@ You should now be able to login with root from another machine on your network i
 3. Install basic Software needed as pre-requisite for myNode installation:
 
    ```sh
-   apt-get -y install sudo tmux make rsync curl gpg
+   apt-get -y install sudo tmux make rsync curl gpg git
    useradd -p $(openssl passwd -1 bolt) -m -s /bin/bash admin
    adduser admin sudo
    ```
