@@ -1,12 +1,12 @@
 Running a myNode requires SD card and an external hard disk (HDD) or solid state drive (SSD) of recommended minimum size **1 TB**.
 
-Memory occupied by each component on external disk is shown below (_updated Feb/13/2020_)
+Memory occupied by each component on external disk is shown below (_updated Aug/07/2020_)
 
 | Software | Size |
 | -- | -- |
-| Bitcoin | 307GB
+| Bitcoin | 341GB
 | QuickSync (optional) | 236GB |
-| Electrum server | 56GB |
+| Electrum server | 61GB |
 | Docker | 3.2GB |
 | LND | 103MB |
 | **Total** | **602GB** |
