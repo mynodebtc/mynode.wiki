@@ -1,4 +1,7 @@
+Running Bitcoin is the primary purpose of myNode.
+
 Check the status of bitcoin on http://mynode.local/bitcoind
+
 
 You can change the configuration by clicking on "View/Edit" button.
 
