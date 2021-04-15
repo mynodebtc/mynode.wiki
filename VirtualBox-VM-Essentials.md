@@ -8,7 +8,7 @@ The VirtualBox VM requires several upgrades and maintenance tasks.
 
 4. The VM image get very bloated, shrinking it can reclaim 100GB+ of space
 
-#Upgrade your Linux dist
+### **Upgrade your Linux dist**
 
 The mynodebtc VirtualBox .OVA is running an old unsupported Linux Kernel.
 
@@ -17,6 +17,7 @@ The VBox VM image is using an older Linux kernel `4.19.0-6-amd64`
 The only way to update the `linux-headers` is to first
 
 `sudo apt-get update`
+
 `sudo apt-get dist-upgrade`
 
 Note this step wipes 
@@ -24,7 +25,7 @@ Note this step wipes
 
 The best course of action would be to make a backup of `/etc/fstab` **before** `dist-upgrade`
 
-However if you have already broken your mynodebtc with a readonly storage partition, you can fix it with the following steps
+However if you have already broken your mynodebtc with a readonly VM OS partition, you can fix it with the following steps
 
 From the terminal, 
 `sudo mount -n -o remount,rw -t ext4 /dev/sda1 /`
@@ -50,7 +51,7 @@ Note the `UUID` and add it to `/etc/fstab`
 
 Everything will work correctly, time is now in sync, you can install the linux-headers, then install the VBoxLinuxAdditions
 
-#Instructions for Linux kernel Upgrade and Guest Additions installation :
+### **Instructions for Linux kernel Upgrade and Guest Additions installation :**
 
 I am running the OracleVM version on a NUC i7. I placed the VM files on a 1TB SSD and it has been working perfectly. 
 
@@ -67,6 +68,7 @@ Note : See my wiki post on upgrading your Linux dist if the linux-headers instal
 To mount the guest additions virtual CD image, it is in the VirtualBox pull down menu
 
 `cd /mnt/hdd`
+
 `mkdir share`
 
 `sudo mount -t iso9660 -o ro /dev/cdrom /mnt/hdd/share`
@@ -84,7 +86,7 @@ $ `sudo apt-get install linux-headers-$(uname -r)`
 
 And then, re-install on the VM the Guest Additions CD ISO
 
-#Instructions for shrinking the VM image size on the HostOS :
+### **Instructions for shrinking the VM image size on the HostOS :**
 
 I've successfully compacted my disk2.vdi saving over 130GB.
 Virtualbox doesn't auto defragment or compress, so even Tor IBD, without using the quicksync torrent, wastes alot of space. 
@@ -111,5 +113,5 @@ This will take 15+ mins
 If everything has gone correctly your disk2.vdi is well over 100GB smaller.
 You can also shrink `disk1.vdi`, but in order to run `zerofree -v /dev/sda1` on the 16GB boot partition you'll need to stop all services writing to the disk and remount it as read-only after booting the VM in `Esc` > Advanced > Recovery mode
 
-#Misc
+### **Misc**
 And in order to prevent the VM from going to sleep, I keep the VM window open/in front.
