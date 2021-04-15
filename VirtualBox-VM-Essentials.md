@@ -51,15 +51,15 @@ Note the `UUID` and add it to `/etc/fstab`
 
 Everything will work correctly, time is now in sync, you can install the linux-headers, then install the VBoxLinuxAdditions
 
-### **Instructions for Linux kernel Upgrade and Guest Additions installation :**
+### **Installation instructions for Linux kernel headers and VirtualBox Guest Additions :**
 
 I am running the OracleVM version on a NUC i7. I placed the VM files on a 1TB SSD and it has been working perfectly. 
 
-I downloaded and installed on the Host : Oracle VM VirtualBox Extension Pack
+I downloaded and installed on the Host Machine : Oracle VM VirtualBox Extension Pack, in addition to VirtualBox.
 
-I had to disable secure boot in BIOS, setup networking as NAT. (Networking and other changes require a VM reboot)
+On the host NUC I had to disable secure boot in BIOS and setup networking as NAT in VirtualBox. (Networking and other changes require a VM reboot)
 
-Then in my VM I needed to install Kernel headers :
+Then in mynodebtc VirtualBox VM I needed to install Kernel headers :
 
 `sudo apt-get install linux-headers-$(uname -r)`
 
