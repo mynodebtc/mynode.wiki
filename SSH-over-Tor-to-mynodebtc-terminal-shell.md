@@ -19,3 +19,8 @@ This also works with OSX brew's tor daemon on port 9050 by running $ `tor` in a 
 `ssh -o ProxyCommand="ncat --proxy-type socks5 --proxy 127.0.0.1:9050 %h %p" admin@mynodebtc_SSH_toraddress.onion -p 22022`
 
 For Linux users, you can install ncat with `sudo apt install nmap`
+
+### **Tor Browser Solution**
+From @RR82 
+
+You need to allow additional permissions. Look at the address bar and click on the icon to the left of the 'onion' (looks like a picture, mountain and sun maybe?). Allow "Extract Canvas Data" and reload and it will look fine. I don't know the security implications, but since its your node I imagine it's fine.
