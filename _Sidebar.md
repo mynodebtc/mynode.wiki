@@ -2,15 +2,10 @@
 * [Downloads](https://mynodebtc.com/download)
 * [Get premium](https://mynodebtc.com/order_now)
 
-#### Contributing
+#### Advanced / Developer
 
-* [Setup Base Image](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image)
-  * [Debian](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-Debian)
-  * [Raspberry Pi 3](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-Raspberry-Pi-3)
-  * [Raspberry Pi 4](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-Raspberry-Pi-4)
-  * [ROCK64](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-ROCK64)
-  * [ROCKPro64](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-ROCKPro64)
-  * [Other](https://github.com/mynodebtc/mynode/wiki/Setup-Base-Image:-Other)
+* [MyNode CLI Commands](https://github.com/mynodebtc/mynode/wiki/MyNode-CLI-commands)
+* [Setup Base Images](https://github.com/mynodebtc/mynode/tree/master/doc)
 
 #### Get Help
 
