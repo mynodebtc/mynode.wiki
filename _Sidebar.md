@@ -1,4 +1,4 @@
-### MYNODE Website
+#### MyNode Website
 * [Downloads](https://mynodebtc.com/download)
 * [Get premium](https://mynodebtc.com/order_now)
 
@@ -15,12 +15,13 @@
 #### Get Help
 
 * [Quick help (Telegram)](https://t.me/mynode_btc)
-* [Detailed help (Reddit)](https://www.reddit.com/r/mynodebtc/)
-* [Serious issues (GitHub)](https://github.com/mynodebtc/mynode/issues)
+* [MyNode Support](https://mynodebtc.com/support)
+* [MyNode Premium Support (Requires Login)](https://mynodebtc.com/premium_support)
+* [Github Issues (GitHub)](https://github.com/mynodebtc/mynode/issues)
 
 #### Troubleshooting
 
-* [Disable/Enable apps](https://github.com/mynodebtc/mynode/wiki/Toggling-apps)
+* [MyNode Guides](https://mynodebtc.github.io/intro/introduction.html)
 
 #### Power users
 
