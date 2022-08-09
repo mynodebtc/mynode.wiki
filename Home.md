@@ -1,3 +1,7 @@
+## NOTICE!
+
+This information may be out of date! New information should go on the [guides website](https://mynodebtc.github.io/). It has a separate [repository](https://github.com/mynodebtc/mynodebtc.github.io) for contributions.
+
 ## Supported Devices
 We currently support images for the following devices:
  - Raspberry Pi 4
